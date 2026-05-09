@@ -1,0 +1,16 @@
+[project]
+name = "marshal-data"
+version = "0.1.0"
+description = "Marshal Services Data"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "marshal-database"
+]
+
+[tool.setuptools.package-dir]
+marshal_data = "./src"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

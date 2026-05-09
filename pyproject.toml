@@ -1,0 +1,27 @@
+[project]
+name = "marshal-services"
+version = "0.1.0"
+description = "Marshal Services"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "python-dotenv[cli]>=1.2.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+marshal-services-api = { workspace = true }
+marshal-services-edge = { workspace = true }
+marshal-data = { workspace = true }
+[tool.uv.sources."marshal-database"]
+git = "https://github.com/f20i/marshal-database.git"
+subdirectory = "python"
+
+[tool.uv.workspace]
+members = [
+  "apps/api",
+  "apps/edge",
+  "packages/data"
+]
